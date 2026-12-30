@@ -1,0 +1,15 @@
+=== spring-boot-notes ===
+Spring Boot is a Java framework for building production-ready backend services.
+It provides embedded servers, dependency injection, and auto-configuration.
+REST APIs built with Spring Boot commonly use controllers, services, and repositories.
+Spring Security adds authentication and role-based access control to Spring applications.
+
+=== react-notes ===
+React is a JavaScript library for building component-based user interfaces.
+TypeScript adds static types to React components and props.
+React applications commonly fetch data from REST APIs and render lists, forms, and dashboards.
+
+=== aws-notes ===
+Amazon Web Services provides cloud services such as EC2 for compute, S3 for object storage, and Lambda for serverless functions.
+Docker containers package applications for consistent deployment.
+CI/CD pipelines automate building, testing, and deploying applications to the cloud.
